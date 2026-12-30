@@ -1,0 +1,7 @@
+.{
+    .name = .node_semver,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xe605879a015cbf8b,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}
